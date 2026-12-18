@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sikandar Abbas — AI/ML Research Enthusiast | Computer Science Student</title>
+  <desc id="desc">Profile banner with a deep navy to violet gradient and a faint neural-network motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1430"/>
+      <stop offset="0.55" stop-color="#16225C"/>
+      <stop offset="1" stop-color="#3B1F6E"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.85" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.12" cy="1" r="0.6">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect width="1000" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <rect width="1000" height="300" fill="url(#glowCyan)"/>
+    <rect width="1000" height="300" fill="url(#glowViolet)"/>
+
+    <!-- faint neural-network motif, right side -->
+    <g stroke="#93C5FD" stroke-opacity="0.18" stroke-width="1.2" fill="none">
+      <path d="M815 60 L880 45 M815 60 L880 125 M815 140 L880 45 M815 140 L880 125 M815 140 L880 205 M815 220 L880 125 M815 220 L880 205"/>
+      <path d="M880 45 L945 95 M880 125 L945 95 M880 125 L945 175 M880 205 L945 175 M880 45 L945 175 M880 205 L945 95"/>
+    </g>
+    <g fill="#BFDBFE" fill-opacity="0.32">
+      <circle cx="815" cy="60" r="5"/><circle cx="815" cy="140" r="5"/><circle cx="815" cy="220" r="5"/>
+      <circle cx="880" cy="45" r="5"/><circle cx="880" cy="125" r="5"/><circle cx="880" cy="205" r="5"/>
+    </g>
+    <g fill="#67E8F9" fill-opacity="0.6">
+      <circle cx="945" cy="95" r="6"/><circle cx="945" cy="175" r="6"/>
+    </g>
+  </g>
+
+  <!-- text -->
+  <text x="64" y="128" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-0.5">Sikandar Abbas</text>
+  <rect x="66" y="152" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="202" fill="#DBEAFE" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500">AI/ML Research Enthusiast <tspan fill="#67E8F9">|</tspan> Computer Science Student</text>
+  <text x="64" y="244" fill="#A5B4FC" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="1.5">LLMs · NLP · GENERATIVE AI · MULTIMODAL AI · DEEP LEARNING</text>
+</svg>
